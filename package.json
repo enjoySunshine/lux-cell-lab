@@ -1,0 +1,23 @@
+{
+  "name": "lux-cell-lab",
+  "version": "1.0.0",
+  "description": "Spread lamp brightness across cells",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/bbox": "7.5.1",
+    "@turf/centroid": "7.5.1",
+    "@turf/clone": "7.5.1",
+    "@turf/distance": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/hex-grid": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "@turf/point-grid": "7.5.1",
+    "@turf/square-grid": "7.5.1",
+    "@turf/triangle-grid": "7.5.1"
+  }
+}
